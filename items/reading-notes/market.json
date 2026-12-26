@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "slug": "reading-notes",
+  "version": "1.0.0",
+  "kind": "idea",
+  "author": "Community",
+  "copy": {
+    "en": {
+      "title": "Reading notes",
+      "summary": "Turn a passage into three takeaways and one open question."
+    },
+    "zh-CN": {
+      "title": "读书笔记",
+      "summary": "从一段文字中提炼三个要点和一个待思考的问题。"
+    }
+  },
+  "tags": [
+    "learning"
+  ],
+  "target": {
+    "mode": "draft",
+    "files": {
+      "en": "en.md",
+      "zh-CN": "zh-CN.md"
+    }
+  }
+}

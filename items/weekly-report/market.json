@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "slug": "weekly-report",
+  "version": "1.0.0",
+  "kind": "idea",
+  "author": "Community",
+  "copy": {
+    "en": {
+      "title": "Weekly report",
+      "summary": "Open the built-in weekly review and choose your sources."
+    },
+    "zh-CN": {
+      "title": "周报",
+      "summary": "打开内置周报，选择本周要回顾的材料。"
+    }
+  },
+  "tags": [
+    "work"
+  ],
+  "target": {
+    "mode": "registered",
+    "pluginId": "hh-ideas",
+    "ideaId": "weekly-report"
+  }
+}

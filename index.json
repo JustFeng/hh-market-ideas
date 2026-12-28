@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "slug": "reading-notes",
+      "updatedAt": "2026-12-26T16:48:07.000Z",
+      "files": [
+        {
+          "path": "items/reading-notes/en.md",
+          "size": 184,
+          "sha256": "383697b4bb541438b3fef501593748bc24de7e62b4e9eb218aada0f98a024a73"
+        },
+        {
+          "path": "items/reading-notes/market.json",
+          "size": 541,
+          "sha256": "4143a231f1c46bb9d70b18bae742c95460a1197c5a03f3483917230786569676"
+        },
+        {
+          "path": "items/reading-notes/zh-CN.md",
+          "size": 181,
+          "sha256": "a7584f17c115a9554e74e5c8847e2ecbf3a7f6bc26df5bd4ee46dbe65b5bb015"
+        }
+      ]
+    },
+    {
+      "slug": "weekly-report",
+      "updatedAt": "2026-12-26T16:48:07.000Z",
+      "files": [
+        {
+          "path": "items/weekly-report/market.json",
+          "size": 512,
+          "sha256": "91ed25c433da563ae20c7dda1974449f9cde8d3d275eadfb0bdfe792eb98d04b"
+        }
+      ]
+    }
+  ]
+}
